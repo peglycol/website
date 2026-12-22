@@ -2,7 +2,7 @@
 name: "Computer Graphics Exercises"
 description: "Some exercises for my computer graphics class."
 tags: ["computer-graphics"]
-image: "./placeholder.png"
+image: "./assets/placeholder.png"
 link: "https://github.com/peglycol/cs174a"
 startDate: "2026-10-18"
 endDate: "2026-11-24"
