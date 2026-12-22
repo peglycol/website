@@ -6,7 +6,8 @@ authors:
   - peglycol
 image: ./assets/banner.png
 tags:
-  - misc
+  - cybersecurity
+  - ctf
 ---
 
 <style>
