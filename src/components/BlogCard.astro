@@ -107,11 +107,6 @@ const authors = await getEntries(post.data.authors)
           }
         }
 
-        entry-authors ~ time::before {
-          content: "·";
-          margin-inline-end: var(--space-3xs);
-        }
-
         entry-tags {
           display: flex;
           flex-wrap: wrap;
@@ -124,10 +119,6 @@ const authors = await getEntries(post.data.authors)
               transparent
             );
           }
-        }
-
-        time ~ entry-tags::before {
-          content: "·";
         }
       }
 

@@ -7,15 +7,8 @@ import type { CollectionEntry } from "astro:content"
 type Props = { project: CollectionEntry<"projects"> }
 
 const { project } = Astro.props
-const {
-  name,
-  description,
-  link,
-  tags,
-  image,
-  startDate,
-  endDate,
-} = project.data
+const { name, description, link, tags, image, startDate, endDate } =
+  project.data
 ---
 
 <li data-tags={tags?.join(",") ?? ""}>
@@ -40,7 +33,7 @@ const {
             <time datetime={startDate.toISOString()}>
               {formatDate(startDate)}
             </time>
-            {" → "}
+            {" - "}
             {endDate ? (
               <time datetime={endDate.toISOString()}>
                 {formatDate(endDate)}
@@ -120,7 +113,7 @@ const {
         }
 
         project-dates ~ project-link::before {
-          content: "·";
+          content: " ";
           color: var(--muted-foreground);
         }
       }

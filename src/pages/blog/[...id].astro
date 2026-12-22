@@ -184,11 +184,6 @@ if (isSubpost(post.id)) {
         }
       }
 
-      post-authors ~ time::before {
-        content: "·";
-        margin-inline-end: var(--space-3xs);
-      }
-
       post-tags {
         --underline: transparent;
 
@@ -203,10 +198,6 @@ if (isSubpost(post.id)) {
             color: var(--foreground);
           }
         }
-      }
-
-      time ~ post-tags::before {
-        content: "·";
       }
 
       a {

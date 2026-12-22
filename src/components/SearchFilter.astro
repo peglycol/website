@@ -223,7 +223,7 @@ const { tags, listSelector, itemLabel, placeholder } = Astro.props
         parts.push(`${selected.length} tag${selected.length > 1 ? "s" : ""}`)
       if (current)
         current.textContent =
-          parts.length > 0 ? parts.join(" · ") : "Search & filter"
+          parts.length > 0 ? parts.join(", ") : "Search & filter"
     }
 
     const filter = () => {

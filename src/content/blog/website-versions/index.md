@@ -1,6 +1,6 @@
 ---
 title: "Website v3"
-description: "I've rebuilt my blogging template from scratch, and it's better in every way I know how to measure."
+description: ""
 date: 2026-09-11
 authors:
   - peglycol
@@ -28,4 +28,4 @@ tags:
 
 ## Introduction
 
-Hello!
+In progress
