@@ -2,8 +2,6 @@
 title: "Cyber Academy Fall 2026 Writeup"
 description: ""
 date: 2026-12-25
-authors:
-  - peglycol
 image: ./assets/banner.png
 tags:
   - cybersecurity
