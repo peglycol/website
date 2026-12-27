@@ -2,6 +2,8 @@
 title: "Personal Website v3"
 description: ""
 date: 2026-12-26
+authors:
+  - peglycol
 image: ./assets/thumbnail.png
 tags:
   - misc
@@ -107,11 +109,10 @@ This time, I wanted a light, convenient, and flexible tool suitable for a small 
 
 Originally, I was wary of using templates because I wanted my website to better reflect myself. However, I liked what astro-erudite offered and it seemed flexible enough to customize in a way I wanted. I'm glad I went with it because it saved me a lot of work, and I didn't think that spending more time building a personal website was worth it over doing other things. You have probably noticed that I don't have actual content on v1 and v2. This is partially because I focused on making it functional instead of what to put on it.
 
-I made some changes to the template:
+The biggest changes to the template were:
 - The navbar stays at the top for all screen sizes. 
 - In [Blog](/blog) and [Projects](/projects), I added a search bar and tags for filtering. 
 - Each project has its own page now in case I want to describe it in more detail.
-- I removed the feature for multiple authors.
 - I customized the light and dark mode backgrounds.
 - The home page has a cool mosaic now.
 - Previous and next buttons at the bottom of blog posts.
