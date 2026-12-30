@@ -4,6 +4,7 @@ description: ""
 date: 2026-12-30
 order: 1
 tags:
+  - cybersecurity
   - ctf
 image: ""
 authors:
@@ -12,7 +13,7 @@ authors:
 
 ## Introduction
 
-This challenge was written by AVDestroyer.
+This challenge was written by AVDestroyer. The flavor text is "Vigenere Cipher is insecure. Maybe I can fix it by using XOR?"
 
 ## Analyzing the Code
 
@@ -34,7 +35,7 @@ We can infer that the comment in the last line is the output of the program when
 
 The variable `output` is a byte string that is appended to for each character in the flag. To see how `output` is produced, we will examine the appended content on line 6.
 
-The code xors `ord(key[i % 6])` with `ord(flag[i])`. In words, it xors the [Unicode value of the character](https://docs.python.org/3/builtins/functions.html#ord) at index `i` mod 6 in `key` with the Unicode value of the character at index `i` in `flag`. This tells us that one byte in `output` corresponds to one character in each `key` and `flag`. Then, `.to_bytes(1,"little")` [converts](https://docs.python.org/3/builtins/stdtypes.html#int.to_bytes) the result from an int to a [byte](https://docs.python.org/3/builtins/stdtypes.html#bytes), matching with `output`'s type. The little endian argument doesn't matter here because we only have one byte.
+The code XORs `ord(key[i % 6])` with `ord(flag[i])`. In words, it XORs the [Unicode value of the character](https://docs.python.org/3/builtins/functions.html#ord) at index `i` mod 6 in `key` with the Unicode value of the character at index `i` in `flag`. This tells us that one byte in `output` corresponds to one character in each `key` and `flag`. Then, `.to_bytes(1,"little")` [converts](https://docs.python.org/3/builtins/stdtypes.html#int.to_bytes) the result from an int to a [byte](https://docs.python.org/3/builtins/stdtypes.html#bytes), matching with `output`'s type. The little endian argument doesn't matter here because we only have one byte.
 
 We notice that the code indexes into `key` with `i % 6`. This suggests that `key` is six characters long. We also notice that the first six characters of flag are known.
 
@@ -50,8 +51,8 @@ Recall XOR properties:
 
 > - A ^ A = 0
 > - 0 ^ A = A
-> - xor is associative
-> - xor is commutative
+> - XOR is associative
+> - XOR is commutative
 
 Solving for `key[i % 6]` when `0 <= i < 6`,
 ```python showLineNumbers=false
@@ -130,4 +131,4 @@ I ran into a few bugs while writing this. First, the given output is in hex, so 
 
 However, after changing that, I was still using the same index `i` for both `flag` and `output`, even though the step size was different. So, I had to add another variable `j` to index through `flag` separately.
 
-Generally, I didn't do the best job at matching the types up, so I went back and cleaned it up by following the original `chall.py` more closely, ending up with the implementation described in [Scripting the Solve](#vigexor-scripting-the-solve).
+I went back and cleaned it up by following the original `chall.py` more closely, ending up with the implementation described in [Scripting the Solve](#vigexor-scripting-the-solve).
