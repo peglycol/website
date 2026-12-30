@@ -63,7 +63,7 @@ You can currently access the [deployment](https://peglycol.github.io/oldsite2/) 
 
 I built v2 with React and Vite. This time, I designed the UI on Figma, found [here](https://www.figma.com/design/qPlZp4H6IKuIATldbnnXFD/website-v2). I remember feeling unsatisfied with the Figma design while I was building the website, so I didn't follow it exactly. Looking back though, I think it would've looked better if I did.
 
-If you compare the Figma and the code, you'll notice that I decided not to include a resume. This project was meant to be seen by recruiters, but I still wanted it to be public and didn't want to dox myself, so I thought a lot about how much information to put on this site. Since then, I've come up with a balance that I'm happy with.
+If you compare the Figma and the code, you'll notice that I chose not to include a resume. This project was meant to be seen by recruiters, but I still wanted it to be public and didn't want to dox myself, so I thought a lot about how much information to put on this site. Since then, I've come up with a balance that I'm happy with.
 
 I decided to follow a similar starry night theme and card layout for v2. I used the [Motion](https://motion.dev/) library to animate the cards. This time, you can also sort the projects by newest/oldest and filter by one or more tags.
 
@@ -107,7 +107,7 @@ You're here!
 
 This time, I wanted a light, convenient, and flexible tool suitable for a small personal site. I decided that the framework [Astro](https://astro.build/) satisfied these qualities well. I also started getting into CTF circles at this time, in which I separately both came across and was recommended [enscribe](https://enscribe.dev/)'s Astro template, [astro-erudite](https://github.com/jktrn/astro-erudite).
 
-Originally, I was wary of using templates because I wanted my website to better reflect myself. However, I liked what astro-erudite offered and it seemed flexible enough to customize in a way I wanted. I'm glad I went with it because it saved me a lot of work, and I didn't think that spending more time building a personal website was worth it over doing other things. You have probably noticed that I don't have actual content on v1 and v2. This is partially because I focused on making it functional instead of what to put on it.
+Originally, I was wary of using templates because I wanted my website to better reflect myself. However, I liked what astro-erudite offered and it seemed flexible enough to customize in a way I wanted. I'm glad I went with it because it saved me a lot of work, and I didn't think that spending more time building a personal website was worth it over doing other things. You have probably noticed that I don't have actual content on v1 and v2. This is partially because I focused on making them functional instead of what to put on them.
 
 The biggest changes to the template were:
 - The navbar stays at the top for all screen sizes. 

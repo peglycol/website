@@ -1,7 +1,7 @@
 ---
-title: "Cyber Academy Fall 2026 Writeup"
+title: "Cyber Academy Fall 2026 Writeups"
 description: ""
-date: 2026-12-25
+date: 2026-12-30
 authors:
   - peglycol
 image: ./assets/banner.png
@@ -27,6 +27,4 @@ tags:
   }
 </style>
 
-## Introduction
-
-In this post, I will be talking about 
+Here is a collection of writeups for challenges that I solved for Cyber Academy in Fall 2026.
