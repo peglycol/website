@@ -4,7 +4,7 @@ description: ""
 date: 2026-12-30
 authors:
   - peglycol
-image: ./assets/banner.png
+image: ./assets/thumbnail.png
 tags:
   - cybersecurity
   - ctf
@@ -27,4 +27,4 @@ tags:
   }
 </style>
 
-Here is a collection of writeups for challenges that I solved for Cyber Academy in Fall 2026.
+Here is a collection of writeups for challenges that I solved for Cyber Academy Fall 2026.

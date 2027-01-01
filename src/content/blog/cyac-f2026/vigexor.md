@@ -13,7 +13,7 @@ authors:
 
 ## Introduction
 
-This challenge was written by AVDestroyer. The flavor text is "Vigenere Cipher is insecure. Maybe I can fix it by using XOR?"
+This challenge was written by AVDestroyer. The flavortext is "Vigenere Cipher is insecure. Maybe I can fix it by using XOR?"
 
 ## Analyzing the Code
 
