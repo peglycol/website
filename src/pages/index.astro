@@ -18,17 +18,12 @@ const ICONS: Record<string, { label: string; icon: SvgComponent }> = {
   itch: { label: "itch.io", icon: Itch },
 }
 
-const links = [
-  ...(author.data.mail
-    ? [{ href: `mailto:${author.data.mail}`, label: "Email", icon: Email }]
-    : []),
-  ...Object.entries(author.data.socials ?? {})
-    .filter(([key]) => key !== "website")
-    .map(([key, href]) => ({
-      href,
-      ...(ICONS[key] ?? { label: key, icon: Link }),
-    })),
-]
+const links = Object.entries(author.data.socials ?? {})
+  .filter(([key]) => key !== "website")
+  .map(([key, href]) => ({
+    href,
+    ...(ICONS[key] ?? { label: key, icon: Link }),
+  }))
 ---
 
 <Layout>
@@ -40,6 +35,11 @@ const links = [
     <mosaic-tile data-span="tall"><span>2</span></mosaic-tile>
     <mosaic-tile data-span="wide" data-filled data-grid>
       <social-grid>
+        {author.data.mail && (
+          <a href="#" data-mail={author.data.mail} aria-label="Email" title="Email">
+            <Email aria-hidden="true" />
+          </a>
+        )}
         {links.map(({ href, label, icon: Icon }) => (
           <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} title={label}>
             <Icon aria-hidden="true" />
@@ -53,6 +53,13 @@ const links = [
     <mosaic-tile data-span="large"><span>6</span></mosaic-tile>
   </mosaic-grid>
 </Layout>
+
+<script>
+  const link = document.querySelector<HTMLAnchorElement>("a[data-mail]")
+  link?.addEventListener("click", () => {
+    link.href = `mailto:${atob(link.dataset.mail!)}`
+  })
+</script>
 
 <style>
   mosaic-grid {

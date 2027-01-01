@@ -12,7 +12,7 @@ const authors = defineCollection({
     pronouns: z.string().optional(),
     avatar: z.url().or(z.string().startsWith("/")),
     bio: z.string().optional(),
-    mail: z.email().optional(),
+    mail: z.base64().optional(),
     socials: z.record(z.string(), z.url()).optional(),
   }),
 })
